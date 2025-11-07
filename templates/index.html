@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <title>Ôn tập Hóa học - Kahoot Style</title>
+
+  <!-- MathJax để hiển thị công thức LaTeX -->
+  <script>
+  window.MathJax = {
+    tex: {inlineMath: [['$', '$'], ['\\(', '\\)']]},
+    svg: {fontCache: 'global'}
+  };
+  </script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+  <div id="app">
+    <!-- Màn hình bắt đầu -->
+    <div id="start-screen" class="screen">
+      <h1>🎯 Ôn tập Hóa học</h1>
+
+      <div class="option-box">
+        <label>
+          <input type="checkbox" id="shuffle-toggle" checked>
+          🔀 Đảo thứ tự câu hỏi
+        </label>
+      </div>
+
+      <button id="start-btn">Bắt đầu</button>
+    </div>
+
+    <!-- Màn hình câu hỏi -->
+    <div id="quiz-screen" class="screen hidden">
+      <div class="question-header">
+        <h2 id="question-number">Câu 1</h2>
+        <p id="question-text"></p>
+      </div>
+      <div class="answers"></div>
+      <button id="next-btn" class="hidden">Tiếp theo ▶</button>
+    </div>
+
+    <!-- Màn hình kết quả -->
+    <div id="result-screen" class="screen hidden">
+      <h2>Kết quả 🎉</h2>
+      <p id="score"></p>
+      <div id="review"></div>
+      <button id="restart-btn">Làm lại 🔁</button>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

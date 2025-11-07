@@ -1,0 +1,1630 @@
+[
+  {
+    "number": 1,
+    "question": "Hằng số cân bằng $K_{c}$ của một phản ứng thuận nghịch phụ thuộc vào yếu tố nào sau đây?",
+    "options": {
+      "A": "Nồng độ",
+      "B": "Nhiệt độ.",
+      "C": "Áp suất",
+      "D": "Chất xúc tác"
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 2,
+    "question": "Các yếu tố có thể ảnh hưởng đến cân bằng hoá học là",
+    "options": {
+      "A": "nồng độ, nhiệt độ và chất xúc tác.",
+      "B": "nồng độ, áp suất và điện tích bề mặt.",
+      "C": "áp suất, nhiệt độ và chất xúc tác.",
+      "D": "nồng độ, nhiệt độ, áp suất và chất xúc tác."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 3,
+    "question": "Cho phản ứng hoá học được biểu diễn như sau: Các chất phản ứng $\\rightleftharpoons$ Các chất sản phẩm.\n\nYếu tố nào sau đây không ảnh hưởng đến cân bằng hoá học?",
+    "options": {
+      "A": "Chất xúc tác.",
+      "B": "Nồng độ các chất phản ứng.",
+      "C": "Nồng độ các sản phẩm.",
+      "D": "Nhiệt độ."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 4,
+    "question": "Cân bằng hóa học:",
+    "options": {
+      "A": "Chỉ bị ảnh hưởng bởi nồng độ của các chất tham gia phản ứng.",
+      "B": "Chỉ bị ảnh hưởng bởi nồng độ của sản phẩm.",
+      "C": "Bị ảnh hưởng bởi nhiệt độ, nồng độ và áp suất.",
+      "D": "Chỉ bị ảnh hưởng bởi nồng độ của các chất tạo thành."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 5,
+    "question": "Các yếu tố làm ảnh hưởng đến chuyển dịch cân bằng hoá học là",
+    "options": {
+      "A": "nồng độ, nhiệt độ, áp suất.",
+      "B": "nồng độ, chất xúc tác, thể tích.",
+      "C": "điện tích bề mặt, chất xúc tác.",
+      "D": "áp suất, nhiệt độ, thể tích."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 6,
+    "question": "Cho phương trình hoá học: $N_{2}O_{4}(g) \\rightleftharpoons 2{NO}_{2}(g),\\Delta H > 0$.\n\nHãy cho biết những yếu tố nào sau đây ảnh hưởng đến sự chuyển dịch cân bằng hoá học trên?",
+    "options": {
+      "A": "Nhiệt độ và nồng độ.",
+      "B": "Áp suất và nồng độ.",
+      "C": "Nồng độ và chất xúc tác.",
+      "D": "Chất xúc tác và nhiệt độ."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 7,
+    "question": "Đối với một hệ ở trạng thái cân bằng, nếu thêm chất xúc tác thì:1",
+    "options": {
+      "A": "Chỉ làm tăng tốc độ phản ứng thuận.2",
+      "B": "Chỉ làm tăng tốc độ phản ứng nghịch.3",
+      "C": "Làm tăng tốc độ phản ứng thuận và 4phản ứng nghịch như nhau.",
+      "D": "Làm giảm tốc độ phản ứng thuận và phản ứng nghịch như nhau."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 8,
+    "question": "Giá trị hằng số cân bằng $K_{c}$ của phản ứng thay đổi khi",
+    "options": {
+      "A": "Thay đổi nồng độ các chất.",
+      "B": "Thay đổi nhiệt độ.",
+      "C": "Thay đổi áp suất.",
+      "D": "Thêm chất xúc tác."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 9,
+    "question": "Cho phản ứng hoá học sau:${Br}_{2}(g) + H_{2}(g) \\rightleftharpoons 2HBr(g)$. Biểu thức hằng số cân bằng $(K_{c})$ của phản ứng trên là",
+    "options": {
+      "A": "$K_{c} = \\frac{2\\lbrack HBr\\rbrack}{\\lbrack{Br}_{2}\\rbrack\\lbrack H_{2}\\rbrack}$",
+      "B": "$K_{c} = \\frac{\\lbrack HBr\\rbrack^{2}}{\\lbrack{Br}_{2}\\rbrack\\lbrack H_{2}\\rbrack}$",
+      "C": "$K_{c} = \\frac{\\lbrack{Br}_{2}\\rbrack\\lbrack H_{2}\\rbrack}{\\lbrack HBr\\rbrack^{2}}$",
+      "D": "$K_{c} = \\frac{\\lbrack HBr\\rbrack}{2\\lbrack{Br}_{2}\\rbrack\\lbrack H_{2}\\rbrack}$"
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 10,
+    "question": "Cho phản ứng hoá học sau: ${CaCO}_{3}(s) \\rightleftharpoons CaO(s) + {CO}_{2}(g)$. Biểu thức hằng số cân bằng $(K_{c})$ của phản ứng trên là",
+    "options": {
+      "A": "$K_{c} = \\frac{\\lbrack CaO\\rbrack\\lbrack{CO}_{2}\\rbrack}{\\lbrack{CaCO}_{3}\\rbrack}$",
+      "B": "$K_{c} = \\frac{\\lbrack{CaCO}_{3}\\rbrack}{\\lbrack CaO\\rbrack\\lbrack{CO}_{2}\\rbrack}$",
+      "C": "$K_{c} = \\lbrack{CO}_{2}\\rbrack$",
+      "D": "$K_{c} = \\frac{\\lbrack{CaCO}_{3}\\rbrack}{\\lbrack{CO}_{2}\\rbrack}$"
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 11,
+    "question": "Hệ phản ứng sau ở trạng thái cân bằng: $H_{2}(g) + I_{2}(g) \\rightleftharpoons 2HI(g)\\ $Biểu thức hằng số cân bằng của phản ứng trên là:",
+    "options": {
+      "A": "$K_{c} = \\frac{\\lbrack 2HI\\rbrack^{2}}{\\lbrack H_{2}\\rbrack\\lbrack I_{2}\\rbrack}$",
+      "B": "$K_{c} = \\frac{\\lbrack H_{2}\\rbrack\\lbrack I_{2}\\rbrack}{2\\lbrack HI\\rbrack}$",
+      "C": "$K_{c} = \\frac{\\lbrack HI\\rbrack^{2}}{\\lbrack H_{2}\\rbrack\\lbrack I_{2}\\rbrack}$",
+      "D": "$K_{c} = \\frac{\\lbrack HI\\rbrack}{\\lbrack H_{2}\\rbrack\\lbrack I_{2}\\rbrack}$"
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 12,
+    "question": "Xét cân bằng: $N_{2}(g) + 3H_{2}(g) \\rightleftharpoons 2{NH}_{3}(g)$\n\nBiểu thức hằng số cân bằng của phản ứng là:",
+    "options": {
+      "A": "$K_{c} = \\frac{\\lbrack{NH}_{3}\\rbrack}{\\lbrack N_{2}\\rbrack\\lbrack H_{2}\\rbrack}$",
+      "B": "$K_{c} = \\frac{\\lbrack{NH}_{3}\\rbrack^{2}}{\\lbrack N_{2}\\rbrack\\lbrack H_{2}\\rbrack^{3}}$",
+      "C": "$K_{c} = \\frac{\\lbrack N_{2}\\rbrack\\lbrack H_{2}\\rbrack}{\\lbrack{NH}_{3}\\rbrack}$",
+      "D": "$K_{c} = \\frac{\\lbrack N_{2}\\rbrack\\lbrack H_{2}\\rbrack^{3}}{\\lbrack{NH}_{3}\\rbrack^{2}}$"
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 13,
+    "question": "Biểu thức tính hằng số cân bằng ($K_{c}$) của phản ứng tổng quát: $aA + bB \\rightleftharpoons cC + dD$ là",
+    "options": {
+      "A": "$K_{c} = \\frac{\\lbrack A\\rbrack^{a}.\\lbrack B\\rbrack^{b}}{\\lbrack C\\rbrack^{c}.\\lbrack D\\rbrack^{d}}$",
+      "B": "$K_{c} = \\frac{\\lbrack A\\rbrack^{a}.\\lbrack B\\rbrack^{b}}{\\lbrack C\\rbrack^{c}.\\lbrack D\\rbrack^{d}}$",
+      "C": "$K_{c} = \\frac{\\lbrack C\\rbrack^{c}.\\lbrack D\\rbrack^{d}}{\\lbrack A\\rbrack^{a}.\\lbrack B\\rbrack^{b}}$",
+      "D": "$K_{c} = \\frac{\\lbrack C\\rbrack.\\lbrack D\\rbrack}{\\lbrack A\\rbrack.\\lbrack B\\rbrack}$"
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 14,
+    "question": "Phát biểu nào sau đây đúng khi nói về sự điện li?",
+    "options": {
+      "A": "Sự điện li là quá trình phân li một chất trong nước thành ion.",
+      "B": "Sự điện li là quá trình hoà tan một chất vào nước tạo thành dung dịch.1",
+      "C": "Sự điện li là quá trình phân li một chất dưới tác dụng của dòng điện.2",
+      "D": "Sự điện li thực chất là quá trình oxi 3hoá - khử."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 15,
+    "question": "Quá trình phân li các chất trong nước tạo thành các ion được gọi là",
+    "options": {
+      "A": "Sự điện li",
+      "B": "Sự điện phân",
+      "C": "Sự li tâm",
+      "D": "Sự ăn mòn."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 16,
+    "question": "Sự điện li là",
+    "options": {
+      "A": "sự phân li các chất thành các phần tử nhỏ hơn.",
+      "B": "sự phân li các chất thành ion khi tan trong nước.",
+      "C": "sự phân li các chất thành các nguyên tử có cấu tạo nên.",
+      "D": "sự phân li các chất thành các chất đơn giản."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 17,
+    "question": "Saccharose là chất không điện li vì",
+    "options": {
+      "A": "phân tử saccharose không có khả năng hoà tan trong nước.",
+      "B": "phân tử saccharose không có khả năng phân li thành ion trong nước.",
+      "C": "phân tử saccharose không có tính dẫn điện.",
+      "D": "phân tử saccharose có khả năng hoà tan trong nước."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 18,
+    "question": "Chất điện li là chất tan trong nước",
+    "options": {
+      "A": "phân li ra ion.",
+      "B": "phân li một phần ra ion.",
+      "C": "phân li hoàn toàn thành ion.",
+      "D": "tạo dung dịch dẫn điện."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 19,
+    "question": "Để đánh giá độ axit và độ kiềm của dung dịch không có số mũ âm người ta dùng đại lượng nào sau đây?",
+    "options": {
+      "A": "$pH$.",
+      "B": "$\\lbrack{OH}^{-}\\rbrack$.",
+      "C": "$\\lbrack H^{+}\\rbrack$.",
+      "D": "$C\\%$."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 20,
+    "question": "Chất nào sau đây không phải chất điện li?",
+    "options": {
+      "A": "$NaCl$.",
+      "B": "$C_{2}H_{5}OH$.",
+      "C": "${HNO}_{3}$.",
+      "D": "$NaOH$."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 21,
+    "question": "Chất nào sau đây thuộc loại chất điện li mạnh?",
+    "options": {
+      "A": "$H_{2}O$.",
+      "B": "${C_{2}H}_{5}OH$.",
+      "C": "$NaOH$.",
+      "D": "${CH}_{3}COOH$."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 22,
+    "question": "Chất nào sau đây thuộc loại chất điện li yếu?",
+    "options": {
+      "A": "$HCl$.",
+      "B": "$K_{2}{SO}_{4}$.",
+      "C": "$NaCl$.",
+      "D": "${CH}_{3}COOH.$"
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 23,
+    "question": "Phát biểu nào sau đây về acid - base theo thuyết Bronsted - Lowry đúng?",
+    "options": {
+      "A": "Acid là chất cho electron.",
+      "B": "Base là chất nhận electron.",
+      "C": "Acid là chất cho proton $(H^{+})$.",
+      "D": "Base là chất nhận neutron."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 24,
+    "question": "Trong dung dịch ${CH}_{3}COONa$ tồn tại cân bằng sau:\n\n${CH}_{3}{COO}^{-} + H_{2}O \\rightleftharpoons {CH}_{3}COOH + {OH}^{-}$. Vai trò của ${CH}_{3}{COO}^{-}$ trong cân bằng trên là:",
+    "options": {
+      "A": "acid.",
+      "B": "base.",
+      "C": "lưỡng tính.",
+      "D": "chất oxi hóa."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 25,
+    "question": "Cho phản ứng:$S^{2 -} + H_{2}O \\rightleftharpoons {HS}^{-} + {OH}^{-}$. Dựa vào thuyết acid - base của Bronsted - Lowry, trong phản ứng trên, chất nào là acid?",
+    "options": {
+      "A": "$S^{2 -}$.",
+      "B": "$H_{2}O$.",
+      "C": "${HS}^{-}$.",
+      "D": "${OH}^{-}$."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 26,
+    "question": "Để cho phenolphtalein vào dung dịch nào sau đây, phenolphtalein sẽ hóa hồng?",
+    "options": {
+      "A": "Dung dịch $NaOH$.",
+      "B": "Dung dịch $HCl$.",
+      "C": "Dung dịch ${HNO}_{3}$.",
+      "D": "Dung dịch ${BaCl}_{2}.$"
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 27,
+    "question": "Để thử cho giấy quỳ vào dung dịch có \\$\\\\text{pH} = 3\\$, giấy quỳ chuyển thành màu",
+    "options": {
+      "A": "đỏ.",
+      "B": "xanh.",
+      "C": "tím.",
+      "D": "vàng."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 28,
+    "question": "Cho từ từ đến dư dung dịch $HCl\\ 0,1M$ vào cốc đựng dung dịch $NaOH$ loãng có nhỏ vài giọt phenolphtalein. Màu dung dịch thay đổi như thế nào?",
+    "options": {
+      "A": "Dung dịch chuyển từ màu đỏ sang màu xanh.",
+      "B": "Dung dịch không thay đổi màu.",
+      "C": "Dung dịch chuyển từ màu hồng sang không màu.",
+      "D": "Dung dịch không màu chuyển sang màu hồng."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 29,
+    "question": "Khí nào phổ biến nhất trong vỏ trái đất?",
+    "options": {
+      "A": "Oxygen.",
+      "B": "Ozone.",
+      "C": "Argon.",
+      "D": "Nitrogen."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 30,
+    "question": "Diêm tiêu Chile hay diêm tiêu Peru là một trong những khoáng chất chứa nguyên tố nitrogen. Diêm tiêu Chile tên gọi của hợp chất nào sau đây?",
+    "options": {
+      "A": "Sodium chlorate.",
+      "B": "Potassium nitrate.",
+      "C": "Ammonium nitrate.",
+      "D": "$Sodium\\ nitrate$"
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 31,
+    "question": "Trong tự nhiên, nguyên tố nitrogen tồn tại trong hợp chất hữu cơ nào sau đây?",
+    "options": {
+      "A": "Tinh bột.",
+      "B": "Cellulose.",
+      "C": "Protein.",
+      "D": "Glucose."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 32,
+    "question": "Trong tự nhiên, nguyên tố nitrogen tồn tại chủ yếu ở dạng đồng vị nào sau đây?",
+    "options": {
+      "A": "$\\ ^{14}N$.",
+      "B": "$\\ ^{13}N$.",
+      "C": "$\\ ^{15}N$.",
+      "D": "$\\ ^{12}N$."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 33,
+    "question": "Trong khí quyển trái đất, nitrogen chiếm bao nhiêu phần trăm thể tích khí quyển?",
+    "options": {
+      "A": "75%\\",
+      "B": "78,1%",
+      "C": "80%.",
+      "D": "21%."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 34,
+    "question": "Nitrogen trong tự nhiên có các đồng vị bền là",
+    "options": {
+      "A": "$\\ ^{14}N(99,63\\%),^{15}N(0,37\\%)$.",
+      "B": "$\\ ^{14}N(99,63\\%),^{16}N(0,37\\%)$.",
+      "C": "$\\ ^{13}N(0,37\\%),^{15}N(99,63\\%)$.",
+      "D": "$\\ ^{14}N(0,37\\%),^{15}N(99,63\\%)$."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 35,
+    "question": "Chất có hàm lượng lớn nhất trong không khí là",
+    "options": {
+      "A": "Nitrogen.",
+      "B": "Oxygen.",
+      "C": "Carbon dioxide.",
+      "D": "hơi nước"
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 36,
+    "question": "Ứng dụng nào sau đây không phải của nitrogen?",
+    "options": {
+      "A": "Tạo khí trơ (giảm nguy cơ cháy nổ\\...).",
+      "B": "Tổng hợp ammonia.",
+      "C": "Tác nhân làm lạnh (bảo quản thực phẩm, mẫu vật sinh học\\...).",
+      "D": "Sản xuất phân lân."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 37,
+    "question": "Trong công nghiệp, phần lớn lượng nitrogen sản xuất ra được dùng để",
+    "options": {
+      "A": "làm môi trường trơ trong luyện kim, điện tử\\...",
+      "B": "tổng hợp phân đạm.",
+      "C": "sản xuất axit nitric.",
+      "D": "tổng hợp amoniac."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 38,
+    "question": "Ứng dụng nào không phải của nitrogen",
+    "options": {
+      "A": "Phân tử ra ion.",
+      "B": "phân li một phần ra ion.",
+      "C": "Môi trường lạnh.",
+      "D": "tạo dung dịch dẫn điện."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 39,
+    "question": "Hệ thống túi khí $(Supplementary\\ Restraint\\ System\\  - \\ SRS)$ là thiết bị tự động được trang bị để hạn chế tác động cho người trên xe khi có tai nạn xảy ra. Khí X và chất điện li $({NaN}_{3})$ được dùng cùng trong thành phần của hóa chất này. Khí $X$ là",
+    "options": {
+      "A": "$O_{2}$.",
+      "B": "$\\ N_{2}$.",
+      "C": "${NH}_{3}$.",
+      "D": "${CO}_{2}$."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 40,
+    "question": "Ở nhiệt độ thường, khí nitrogen khá trơ về mặt hoá học của nó là do",
+    "options": {
+      "A": "nitrogen có bán kính nguyên tử nhỏ.",
+      "B": "nitrogen có độ âm điện lớn.",
+      "C": "phân tử nitrogen có liên kết ba rất bền.",
+      "D": "phân tử nitrogen không phân cực."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 41,
+    "question": "Phát biểu nào sau đây không đúng?",
+    "options": {
+      "A": "Nitrogen là phân tử không phân cực nên ít tan trong nước.",
+      "B": "Nitrogen không duy trì sự cháy, không duy trì sự hô hấp.",
+      "C": "Nitrogen kém hoạt động hoá học là do bán kính nguyên tử nhỏ.",
+      "D": "Giữa hai nguyên tử N trong nitrogen có hai liên kết $\\pi$."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 42,
+    "question": "Ở nhiệt độ thường, nitrogen thể hiện tính khử khi phản ứng với đơn chất nào sau đây?",
+    "options": {
+      "A": "Mg.",
+      "B": "$O_{2}$.",
+      "C": "$Ca$.",
+      "D": "$H_{2}$."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 43,
+    "question": "Trong tự nhiên, những cơn mưa giông kèm sấm sét sẽ có phản ứng giữa nitrogen với khí oxygen theo phản ứng: $N_{2}(g) + O_{2}(g) \\rightleftharpoons 2NO(g)$. Trong phản ứng trên nitrogen thể hiện tính chất?",
+    "options": {
+      "A": "Tính khử.",
+      "B": "Tính oxi hóa.",
+      "C": "Tính acid.",
+      "D": "Tính base."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 44,
+    "question": "Chất nào sau đây có thể tạo thành từ phản ứng trực tiếp giữa hai đơn chất?",
+    "options": {
+      "A": "${NO}_{2}$.",
+      "B": "${NH}_{3}$.",
+      "C": "${HNO}_{3}$.",
+      "D": "$N_{2}O$."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 45,
+    "question": "Cho các phản ứng sau:\n\n$$(1)N_{2}(g) + O_{2}(g) \\rightleftharpoons 2NO(g)$$\n\n$$(2)N_{2}(g) + 3H_{2}(g) \\rightleftharpoons 2{NH}_{3}(g)$$\n\nTrong hai phản ứng trên thì nitrogen",
+    "options": {
+      "A": "chỉ thể hiện tính oxi hóa.",
+      "B": "chỉ thể hiện tính khử.",
+      "C": "thể hiện tính khử và tính oxi hóa. )",
+      "D": "không thể hiện tính khử và tính oxi hóa."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 46,
+    "question": "Nitrogen chỉ phản ứng với oxygen khi có tia lửa điện hoặc nhiệt độ cao. Cách giải thích nào sau đây là tốt nhất cho điều kiện phản ứng trên?1",
+    "options": {
+      "A": "Do nitrogen kém hoạt động hoá học ở nhiệt độ thường.2",
+      "B": "Năng lượng liên kết giữa các phân tử lớn, phản ứng lại thu nhiệt nên cần nhiệt độ cao.",
+      "C": "Liên kết giữa các nguyên tử trong $N_{2}$ và $O_{2}$ lớn, phản ứng tỏa nhiệt.",
+      "D": "Liên kết giữa các nguyên tử trong $N_{2}$ và $O_{2}$ lớn, phản ứng tỏa nhiệt nên cần đun nóng ban đầu."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 47,
+    "question": "Nitrogen là một trong những thành phần chính của không khí, hàm lượng của nó rất cao, các nhà khoa học đã thiết kế một loại động cơ hơi nước sử dụng nitrogen lỏng. S1ự dụng sự bay hơi của nitrogen lỏng để chạy đầu máy xe lửa đã đạt được mức dịch chuyển tiềm năng lượng. Cơ sở của ứng dụng này là",
+    "options": {
+      "A": "Phân huỷ của nitrogen lỏng là $- 195,8^{\\circ}C$.",
+      "B": "Phản ứng giữa nitrogen và oxygen tỏa nhiệt.",
+      "C": "Nitrogen cháy trong không khí.",
+      "D": "Nitrogen chiếm khoảng 78% (thể tích) trong không khí."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 48,
+    "question": "Cho một số ứng dụng:\n\n\\(1\\) Nguyên liệu tổng hợp ammonia.\n\n\\(2\\) Khí bảo vệ để hàn kim loại.\n\n\\(3\\) Làm lạnh đèn.\n\n\\(4\\) Bảo quản trái cây và ngũ cốc.\n\nNhững ứng dụng nào dựa trên cơ sở tính kém hoạt động hoá học của nitrogen?",
+    "options": {
+      "A": "(2) và (3).",
+      "B": "(1) và (4).",
+      "C": "(2), (3) và (4).",
+      "D": "(1) và (2)."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 49,
+    "question": "Số cặp electron chưa liên kết (cặp electron tự do) trên mỗi phân tử $ammonia$ là?",
+    "options": {
+      "A": "1.",
+      "B": "2.",
+      "C": "3.",
+      "D": "4."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 50,
+    "question": "Công thức Lewis của phân tử $ammonia$ là (ảnh bị lỗi nên tự học) ",
+    "options": {
+      "A": "![IMG_256](./media/media/image1.png){width=\"0.45902777777777776in\" height=\"0.34444444444444444in\"}  <!-- -->",
+      "B": "![](./media/media/image2.png){width=\"0.56875in\" height=\"0.4201388888888889in\"}",
+      "C": "![](./media/media/image3.png){width=\"0.7006944444444444in\" height=\"0.5173611111111112in\"}",
+      "D": "![](./media/media/image4.png){width=\"0.7319444444444444in\" height=\"0.5402777777777777in\"}"
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 51,
+    "question": "Phân tử ammonium có dạng hình học là",
+    "options": {
+      "A": "chóp tam giác.",
+      "B": "chữ T.",
+      "C": "chóp tứ giác.",
+      "D": "tam giác đều."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 52,
+    "question": "Tính chất các muối ammonium đều",
+    "options": {
+      "A": "không tan trong nước.",
+      "B": "tan trong nước.",
+      "C": "là chất điện li yếu.",
+      "D": "là chất lỏng ở điều kiện thường."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 53,
+    "question": "Ammonia không có ứng dụng nào sau đây?",
+    "options": {
+      "A": "Thuốc bổ sung điện giải.",
+      "B": "Sản xuất phân bón.",
+      "C": "Chất phụ gia thực phẩm.",
+      "D": "Khử trùng nước."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 54,
+    "question": "Muối ${NH}_{4}Cl$ tác dụng với dung dịch chất nào sau đây?",
+    "options": {
+      "A": "${Ca(OH)}_{2}$.",
+      "B": "${NaNO}_{3}$.",
+      "C": "$({NH}_{4})\\ _{2}{SO}_{4}$.",
+      "D": "$KCl$."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 55,
+    "question": "Nhiệt phân muối ${NH}_{4}{HCO}_{3}thu\\ được\\ khí\\ X,{CO}_{2}và\\ H_{2}O$. Khí X là",
+    "options": {
+      "A": "$N_{2}$",
+      "B": "${NH}_{3}$.",
+      "C": "$N_{2}O$.",
+      "D": "$NO$"
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 56,
+    "question": "Nhiệt phân ${NH}_{4}{NO}_{3}$ thu được hợp chất của $N$ là",
+    "options": {
+      "A": "NO.",
+      "B": "${NO}_{2}$.",
+      "C": "$N_{2}O$.",
+      "D": "$N_{2}O_{3}$."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 57,
+    "question": "Sản phẩm của phản ứng nhiệt phân nào sau đây không đúng?",
+    "options": {
+      "A": "${NH}_{4}{NO}_{2} \\rightarrow N_{2} + 2H_{2}O$.",
+      "B": "${NH}_{4}{NO}_{3} \\rightarrow {NH}_{3} + {HNO}_{3}$.",
+      "C": "${NH}_{4}Cl \\rightleftharpoons {NH}_{3} + HCl$.",
+      "D": "${NH}_{4}{HCO}_{3} \\rightarrow {NH}_{3} + {CO}_{2} + H_{2}O$."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 58,
+    "question": "Nhận xét nào sau đây không đúng về muối $ammonium$",
+    "options": {
+      "A": "Muối $ammonium$ bền với nhiệt.",
+      "B": "Các muối ammonium đều là chất điện li mạnh.",
+      "C": "Tất cả các muối ammonium đều tan trong nước.",
+      "D": "Các muối ammonium đều bị thuỷ phân trong nước."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 59,
+    "question": "Trong nông nghiệp, $ammonium\\ nitrate$ được sử dụng làm phân bón hóa học, cung cấp lượng đạm đáng kể cho cây trồng. Công thức của ammonium nitrate là",
+    "options": {
+      "A": "${NH}_{4}{NO}_{2}$.",
+      "B": "${NH}_{4}{NO}_{3}$.",
+      "C": "${NH}_{3}{HCO}_{3}$.",
+      "D": "$({NH}_{4})_{2}{CO}_{3}$."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 60,
+    "question": "Phân đạm cung cấp nitrogen cho cây dưới dạng",
+    "options": {
+      "A": "$N_{2}$.",
+      "B": "${KNO}_{3}$.",
+      "C": "${NH}_{4}Cl$.",
+      "D": "$ion\\ {NH}_{4}^{+},{NO}_{3}^{-}$."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 61,
+    "question": "Loại phân bón hoá học có tác dụng giúp cây phát triển nhanh, cho nhiều hạt, củ, quả là",
+    "options": {
+      "A": "phân đạm.",
+      "B": "phân lân.",
+      "C": "phân kali.",
+      "D": "phân vi lượng."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 62,
+    "question": "Muối được làm bột nở trong thực phẩm là",
+    "options": {
+      "A": "$({NH}_{4})_{2}{CO}_{3}$.",
+      "B": "${Na}_{2}{CO}_{3}$.",
+      "C": "${NH}_{4}{HCO}_{3}$.",
+      "D": "${NH}_{4}Cl$.  **"
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 63,
+    "question": "** Tính base của muối đó",
+    "options": {
+      "A": "nguyên tử nitrogen còn một cặp electron không liên kết tạo ra vùng mật độ điện tích âm trên nguyên tử nitrogen.",
+      "B": "phân tử ${NH}_{3}$ có ba liên kết cộng hoá trị phân cực lệch về phía nguyên tử nitrogen làm cho nguyên tử hydrogen mang một phần điện tích dương.",
+      "C": "Phân tử ${NH}_{3}$ tan nhiều trong nước, có khả năng tạo liên kết hydrogen với phân tử nước và liên kết hydrogen với nhau.",
+      "D": "Phân tử ${NH}_{3}$ tan nhiều trong nước và phân li ra ion ${OH}^{-}$ có môi trường base."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 64,
+    "question": "Muối ${NH}_{4}Cl$ tác dụng được với dung dịch chất nào sau đây?",
+    "options": {
+      "A": "${Ca(OH)}_{2}$.",
+      "B": "${NaNO}_{3}$.",
+      "C": "$({NH}_{4})_{2}{SO}_{4}$.",
+      "D": "$KCl$."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 65,
+    "question": "Nhiệt phân muối ${NH}_{4}{HCO}_{3}$ thu được khí $X,{CO}_{2}\\ và{\\ H}_{2}O$. Khí X là",
+    "options": {
+      "A": "$N_{2}$.",
+      "B": "${NH}_{3}$.",
+      "C": "$N_{2}O$.",
+      "D": "NO."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 66,
+    "question": "Nhiệt phân ${NH}_{4}{NO}_{3}$ thu được hợp chất của nitrogen là",
+    "options": {
+      "A": "NO.",
+      "B": "${NO}_{2}$.",
+      "C": "$N_{2}O$.",
+      "D": "$N_{2}O_{3}$."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 67,
+    "question": "Sản phẩm của phản ứng nhiệt phân nào sau đây không đúng?",
+    "options": {
+      "A": "${NH}_{4}{NO}_{2} \\rightarrow N_{2} + 2H_{2}O$.",
+      "B": "${NH}_{4}{NO}_{3} \\rightarrow {NH}_{3} + {HNO}_{3}$.",
+      "C": "${NH}_{4}Cl \\rightleftharpoons {NH}_{3} + HCl$.",
+      "D": "${NH}_{4}{HCO}_{3} \\rightarrow {NH}_{3} + {CO}_{2} + H_{2}O$."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 68,
+    "question": "Phát biểu nào sau đây không đúng?",
+    "options": {
+      "A": "Các muối ammonium đều dễ tan trong nước.",
+      "B": "Dung dịch muối ammonium đun nóng đều tự phân hủy thành ammonia và acid tương ứng.",
+      "C": "Các muối ammonium tan trong dung dịch kiềm giải phóng khí ammonia.",
+      "D": "Dung dịch muối ammonium phân ly hoàn toàn thành ion"
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 69,
+    "question": "Để phân biệt các dung dịch riêng biệt đã nhận: ${NH}_{4}{NO}_{3},Al({NO}_{3})_{3},({NH}_{4})_{2}{SO}_{4}$. người ta dùng dung dịch",
+    "options": {
+      "A": "NaOH.",
+      "B": "${BaCl}_{2}$.",
+      "C": "${NaHSO}_{4}$.",
+      "D": "$Ba(OH)_{2}$."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 70,
+    "question": "Cho muối X vào dung dịch NaOH}\\$đun nóng, thu được một chất khí làm xanh giấy quỳ ẩm. Chất nào sau đây thỏa mãn tính chất của X}?",
+    "options": {
+      "A": "$K_{2}{SO}_{4}$.",
+      "B": "${NH}_{4}{NO}_{3}$.",
+      "C": "${CaCO}_{3}$.",
+      "D": "${FeCl}_{2}$."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 71,
+    "question": "Cho muối Y} vào dung dịch $Ba(OH)_{2}$ đun nóng, thấy xuất hiện kết tủa màu trắng, đồng thời có khí thoát ra làm xanh giấy quỳ ẩm. Chất nào sau đây thỏa mãn tính chất của Y?",
+    "options": {
+      "A": "${Na}_{2}{SO}_{4}$.",
+      "B": "${NH}_{4}Cl$.",
+      "C": "${NH}_{4}{NO}_{3}$.",
+      "D": "${Na}_{2}{SO}_{4}$."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 72,
+    "question": "Số oxi hóa của nitrogen trong ${HNO}_{3}$ là",
+    "options": {
+      "A": "+2.",
+      "B": "+3.",
+      "C": "+4.",
+      "D": "+5."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 73,
+    "question": "Dựa vào công thức cấu tạo của nitric acid, phát biểu nào sau đây không đúng?",
+    "options": {
+      "A": "Nitrogen có số oxi hóa +5, là số oxi hóa cao nhất của nitrogen.",
+      "B": "Liên kết O-H phân cực mạnh về phía nguyên tử oxygen.",
+      "C": "Phân tử nitric acid có chứa một liên kết cho nhận.",
+      "D": "Phân tử nitric acid phân cực."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 74,
+    "question": "Phân tử ${HNO}_{3}$ có cấu tạo như sau: (ảnh bị lỗi) Các loại liên kết có trong phân tử ${HNO}_{3}$ là",
+    "options": {
+      "A": "cộng hoá trị và ion.",
+      "B": "ion và phối trí.",
+      "C": "phối trí (cho - nhận) và cộng hoá trị.",
+      "D": "cộng hoá trị và hydro."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 75,
+    "question": "Phân tử HNO3 có cấu tạo như sau: Các nhận định sau về cấu tạo phân tử nitric acid, nhận định nào sai? (ảnh bị lỗi)",
+    "options": {
+      "A": "Liên kết O-H phân cực về oxygen.",
+      "B": "Nguyên tử N có số oxi hoá là +5\\$.",
+      "C": "Liên kết $N \\rightarrow O$ là liên kết ion.",
+      "D": "Liên kết $N \\rightarrow O$ là liên kết cho nhận."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 76,
+    "question": "Công thức hóa học của nitric acid là",
+    "options": {
+      "A": "${NaNO}_{3}$",
+      "B": "${HNO}_{2}.$",
+      "C": "${HNO}_{3}.$",
+      "D": "$H_{2}{NO}_{3}$."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 77,
+    "question": "Trong phân tử ${HNO}_{3}$, nguyên tử N có",
+    "options": {
+      "A": "hoá trị V, số oxi hoá +5.",
+      "B": "hoá trị IV, số oxi hoá +5.",
+      "C": "hoá trị V, số oxi hoá +4.",
+      "D": "hoá trị IV, số oxi hoá +3."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 78,
+    "question": "Phân tử nào sau đây có liên kết cho - nhận?",
+    "options": {
+      "A": "${NH}_{3}.$",
+      "B": "$N_{2}.$",
+      "C": "${HNO}_{3}.$",
+      "D": "$H_{2}.$"
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 79,
+    "question": "Nitric acid được sử dụng để phá mẫu quặng trong việc nghiên cứu, xác định hàm lượng các kim loại trong quặng đó có",
+    "options": {
+      "A": "tính oxi hoá mạnh.",
+      "B": "tính khử.",
+      "C": "tính khử và tính axit mạnh.",
+      "D": "tính acid mạnh."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 80,
+    "question": "Ứng dụng đặc trưng và nổi bật nhất của nước cường toan là hoà tan kim loại quý nhằm phục vụ quá trình kiểm tra xác định độ tinh khiết, thu hồi hoặc tái chế chúng. Au tan trong nước cường toan theo phương trình (đã được đơn giản hóa) sau: $Au + {HNO}_{3} + 3HCl \\rightarrow {AuCl}_{3} + NO + 2H_{2}O$. Vai trò của ${HNO}_{3}$ trong phản ứng trên là",
+    "options": {
+      "A": "Chất khử.",
+      "B": "Chất oxi hóa.",
+      "C": "Môi trường.",
+      "D": "Chất oxi hoá và môi trường."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 81,
+    "question": "Nitric acid là nguyên liệu hóa học quan trọng, chủ yếu được sử dụng trong sản xuất phân đạm, thuốc súng, thuốc nhuộm, dược phẩm, nhựa và các sản phẩm khác. Phát biểu nào sau đây về nitric acid đặc là không đúng?",
+    "options": {
+      "A": "Copper thụ động hoá trong nitric acid đậm đặc ở nhiệt độ phòng.",
+      "B": "Kém bền, bị phân huỷ khi chiếu sáng.",
+      "C": "Khả năng phản ứng với carbon chứng tỏ nó có tính oxi hoá mạnh.",
+      "D": "Nồng độ dung dịch giảm khi tiếp xúc với không khí."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 82,
+    "question": "Các nhóm kim loại đều không phản ứng được với \\$${HNO}_{3}$?",
+    "options": {
+      "A": "Au, Pt.",
+      "B": "Au, Pt, S.",
+      "C": "Al, Au.",
+      "D": "Fe, Pt."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 83,
+    "question": "Hợp chất của N nào sau đây không tạo ra khí ${HNO}_{3}$ tác dụng với kim loại?",
+    "options": {
+      "A": "NO.",
+      "B": "${NH}_{4}{NO}_{3}$.",
+      "C": "$N_{2}$.",
+      "D": "${NO}_{2}$."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 84,
+    "question": "Kim loại M phản ứng được với: dung dịch HCl, dung dịch ${HNO}_{3}$đặc, nguội. Kim loại M là",
+    "options": {
+      "A": "Ag.",
+      "B": "Zn.",
+      "C": "Fe.",
+      "D": "Al."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 85,
+    "question": "Oxit nào sau đây bị ${HNO}_{3}$ đặc, nguội phản ứng với dung dịch ${HNO}_{3}$ loãng?",
+    "options": {
+      "A": "$Fe(OH)_{3}.$",
+      "B": "$FeO.$",
+      "C": "${Fe}_{2}O_{3}.$",
+      "D": "${Al}_{2}O_{3}.$"
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 86,
+    "question": "${HNO}_{3}$ thể hiện tính oxi hoá trong phản ứng với",
+    "options": {
+      "A": "$Ba(OH)_{2}.$",
+      "B": "$MgO.$",
+      "C": "${Fe}_{2}O_{3}.$",
+      "D": "$Fe(OH)_{3}.$"
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 87,
+    "question": "Trong phản ứng với ${Ca(OH)}_{2},{HNO}_{3}$ đóng vai trò là chất oxi hoá?",
+    "options": {
+      "A": "${HNO}_{3}.$",
+      "B": "$Ca(OH)_{2}.$",
+      "C": "$Cu(OH)_{2}.$",
+      "D": "${CaCO}_{3}.$"
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 88,
+    "question": "Cặp chất nào dưới đây đều bị oxi hóa khi tác dụng với ${HNO}_{3}$đặc, nóng?",
+    "options": {
+      "A": "$S,Fe(OH)_{2}.$",
+      "B": "$C,CuO.$",
+      "C": "$Al,Ba(OH)_{2}.$",
+      "D": "$Fe,{CaCO}_{3}.$"
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 89,
+    "question": "Oxide của nitrogen thường độc ở nhiệt độ rất cao, khí nitrogen có trong không khí bị oxi hóa được gọi là",
+    "options": {
+      "A": "Nitrogen oxide",
+      "B": "Nitric oxide",
+      "C": "${NO}_{x}$",
+      "D": "$Nitrous\\ oxide$"
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 90,
+    "question": "Oxide của nitrogen được tạo thành khi nguyên tố nitrogen trong nhiên liệu hoặc sinh ra khỏi két hợp với oxygen dư thừa trong không khí được gọi là",
+    "options": {
+      "A": "Nitrous oxide",
+      "B": "Nitric oxide",
+      "C": "${NO}_{x}$",
+      "D": "Nitrogen oxide"
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 91,
+    "question": "Trong tự nhiên, đơn chất sulfur được phân bố ở vùng lân cận núi lửa và suối nước nóng. Khi núi lửa hoạt động, sulfur được giải phóng ra khỏi lõi Trái Đất chủ yếu ở dạng",
+    "options": {
+      "A": "${SO}_{2}.$",
+      "B": "$H_{2}S.$",
+      "C": "$H_{2}{SO}_{4}.$",
+      "D": "${SO}_{2}vàH_{2}S.$"
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 92,
+    "question": "Phần lớn sulfur tồn tại ở dạng hợp chất trong thành phần của các khoáng vật, như quặng pyrite, thạch cao, barite. Thành phần chính của quặng pyrite là",
+    "options": {
+      "A": "${FeS}_{2}.$",
+      "B": "$FeS.$",
+      "C": "${CaSO}_{4}.$",
+      "D": "${BaSO}_{4}$."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 93,
+    "question": "Tính chất nào sau đây không phải tính chất vật lí của sulfur?",
+    "options": {
+      "A": "Màu vàng ở điều kiện thường.",
+      "B": "Dẫn điện ở điều kiện thường.",
+      "C": "Không tan trong benzene.",
+      "D": "Không tan trong nước."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 94,
+    "question": "Chọn phát biểu đúng về tính chất vật lí của sulfur ở điều kiện thường?",
+    "options": {
+      "A": "Chất khí, mùi hắc, tan nhiều trong nước",
+      "B": "Chất rắn, màu vàng không tan trong nước.",
+      "C": "Chất rắn, không màu không tan trong nước.",
+      "D": "Chất lỏng, sánh như dầu, hút ẩm mạnh."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 95,
+    "question": "Trong tự nhiên, đồng vị sulfur chiếm thành phần nhiều nhất là",
+    "options": {
+      "A": "$\\ ^{32}S$.",
+      "B": "$\\ ^{34}S$.",
+      "C": "$\\ ^{36}S$.",
+      "D": "$\\ ^{33}S$."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 96,
+    "question": "Chọn phát biểu đúng về tính chất vật lí của sulfur ở điều kiện thường?",
+    "options": {
+      "A": "Chất khí, mùi hắc, tan nhiều trong nước.",
+      "B": "Chất rắn, màu vàng, không tan trong nước.",
+      "C": "Chất rắn, không màu, không tan trong nước.",
+      "D": "Chất lỏng, sánh như dầu, hút ẩm mạnh."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 97,
+    "question": "Ở dạng phân tử, sulfur gồm các nguyên tử liên kết cộng hóa trị với nhau tạo thành mạch vòng.\n\nĐể đơn giản, người ta dùng kí hiệu S. Số nguyên tử sulfur ở dạng mạch vòng là",
+    "options": {
+      "A": "4.",
+      "B": "6.",
+      "C": "8.",
+      "D": "2."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 98,
+    "question": "Đơn chất vừa có tính oxi hóa vừa có tính khử là",
+    "options": {
+      "A": "$F_{2}.$",
+      "B": "$O_{2}.$",
+      "C": "$S.$",
+      "D": "$O_{2}.$"
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 99,
+    "question": "Nguyên tử S đóng vai trò là chất khử, vừa là chất oxi hoá trong phản ứng nào sau đây?",
+    "options": {
+      "A": "$S + 2Na \\rightarrow {Na}_{2}S.$",
+      "B": "$S + {HNO}_{3(đặc)} \\rightarrow H_{2}{SO}_{4} + 6{NO}_{2} + 2H_{2}O.$",
+      "C": "$S + 3F_{2} \\rightarrow {SF}_{6}.$",
+      "D": "$4S + 6{NaOH}_{(đặc)} \\rightarrow 2{Na}_{2}S + {Na}_{2}{SO}_{3} + 3H_{2}O.$"
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 100,
+    "question": "Kim loại nào sau đây tác dụng với sulfur ở nhiệt độ thường?",
+    "options": {
+      "A": "Fe",
+      "B": "Al.",
+      "C": "Hg.",
+      "D": "Cu."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 101,
+    "question": "Sulfur là chất khử trong phản ứng nào sau đây?",
+    "options": {
+      "A": "$S + O_{2} \\rightarrow {SO}_{2}.$",
+      "B": "$S + H_{2} \\rightarrow H_{2}S.$",
+      "C": "$S + Fe \\rightarrow FeS.$",
+      "D": "$S + Hg \\rightarrow HgS.$"
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 102,
+    "question": "Sulfur thể hiện tính oxi hoá khi tác dụng với chất nào dưới đây?",
+    "options": {
+      "A": "$O_{2}$.",
+      "B": "Al.",
+      "C": "$H_{2}{SO}_{4}đặc$.",
+      "D": "$F_{2}$."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 103,
+    "question": "Sulfur là chất oxi hoá trong phản ứng nào sau đây?",
+    "options": {
+      "A": "$S + O_{2} \\rightarrow {SO}_{2}.$",
+      "B": "$S + 2H_{2}{SO}_{4} \\rightarrow 3{SO}_{2} + 2H_{2}O.$",
+      "C": "$S + Fe \\rightarrow FeS.$",
+      "D": "$S + 3F_{2} \\rightarrow {SF}_{6}.$"
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 104,
+    "question": "Trong công nghiệp, phần lớn sulfur đơn chất sau khi khai thác ở các mỏ được dùng làm nguyên liệu",
+    "options": {
+      "A": "lưu hóa cao su thiên nhiên.",
+      "B": "sản xuất $sulfuric\\ acid$.",
+      "C": "điều chế thuốc bảo vệ thực vật.",
+      "D": "bảo chế thuốc đông y."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 105,
+    "question": "Khi sục khí ${SO}_{2}$ vào dung dịch $H_{2}S$ thì có hiện tượng gì?",
+    "options": {
+      "A": "Dung dịch bị vẩn đục màu đen.",
+      "B": "Không có hiện tượng gì.",
+      "C": "Dung dịch chuyển thành màu nâu đen.",
+      "D": "Tạo thành chất rắn màu đỏ."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 106,
+    "question": "Ở điều kiện thích hợp, sulfur dioxide đóng vai trò là chất oxi hóa khi tham gia phản ứng với chất nào sau đây?",
+    "options": {
+      "A": "${NO}_{2}$.",
+      "B": "$H_{2}S$.",
+      "C": "NaOH.",
+      "D": "$O_{2}$."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 107,
+    "question": "Quá trình đốt than sinh ra khí $H_{2}S$ là",
+    "options": {
+      "A": "sulfur dioxide.",
+      "B": "sulfuric acid.",
+      "C": "sulfur dioxide.",
+      "D": "hydrogen sulfide."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 108,
+    "question": "Hầu hết các kim loại được tìm thấy dưới dạng quặng trên bề mặt Trái Đất và trải qua nhiều quá trình để tách được kim loại khỏi quặng. Quặng nào dưới đây không tạo thành sulfur dioxide khi nung trong lò cao?",
+    "options": {
+      "A": "Pyrite.",
+      "B": "Thạch cao.",
+      "C": "Chalcopyrite.",
+      "D": "Chì sua."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 109,
+    "question": "Magnesium sulfate được sử dụng làm thuốc để cung cấp magnesium cho cơ thể, giúp giảm các cơn đau cơ, giảm hiện tượng chuột rút. Một phân tử magnesium sulfate có thể kết hợp với 7 phân tử nước. Vậy,magnesium sulfate còn được sử dụng làm chất hút ẩm, chất hút mồ hôi tay của các vận động viên thể dục dụng cụ. Công thức của magnesium sulfate là",
+    "options": {
+      "A": "${MgSO}_{4}$.",
+      "B": "${MgSO}_{4} \\cdot 7H_{2}O$.",
+      "C": "${MgSO}_{4}$.",
+      "D": "${MgSO}_{3} \\cdot 7H_{2}O$."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 110,
+    "question": "Muối X không tan trong nước và các dung môi thông thường. Trong y học, X thường được dùng làm chất cản quang trong xét nghiệm X-quang đường tiêu hóa. Công thức của X là",
+    "options": {
+      "A": "${Ba(OH)}_{2}.$",
+      "B": "${BaSO}_{4}.$",
+      "C": "${MgSO}_{4}.$",
+      "D": "$K_{2}{SO}_{4}.$"
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 111,
+    "question": "Khi pha loãng dung dịch sulfuric acid đặc cần tuân thủ thao tác nào sau đây để đảm bảo an toàn?",
+    "options": {
+      "A": "Rót từ acid vào nước.",
+      "B": "Rót nhanh acid vào nước.",
+      "C": "Rót từ nước vào acid.",
+      "D": "Rót nhanh nước vào acid."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 112,
+    "question": "Cách bảo quản sulfuric acid không hợp lí là",
+    "options": {
+      "A": "Đựng trong chai, lọ có nút đậy chặt, đặt ở vị trí chắc chắn.",
+      "B": "Đặt cách các chất dễ cháy, nổ như chlorate, perchlorate.",
+      "C": "Sử dụng găng tay, đeo kính bảo hộ, mặc áo thí nghiệm khi sử dụng sulfuric acid.",
+      "D": "Để hở lọ đựng sulfuric acid để tránh trường hợp nên khí gây cháy nổ."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 113,
+    "question": "Bước đầu tiên khi sơ cứu một người bị bỏng bởi sulfuric acid là",
+    "options": {
+      "A": "Rửa với nước lạnh nhiều lần.",
+      "B": "Trung hòa $acid\\ bằng\\ {NaHCO}_{3}$.",
+      "C": "Băng bó tạm thời vết bỏng.",
+      "D": "Đến cơ sở y tế gần nhất."
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 114,
+    "question": "Khi pha loãng dung dịch $H_{2}{SO}_{4}$ đặc, cần phải làm thế nào?",
+    "options": {
+      "A": "Rót từ acid vào nước.",
+      "B": "Rót từ nước vào dung dịch acid đặc.",
+      "C": "Rót từ acid đặc vào dung dịch nước và khuấy nhanh.",
+      "D": "Rót nước vào \\$\\\\text{acid}\\$ đặc và khuấy nhanh.  **"
+    },
+    "correct": null,
+    "type": "choice"
+  },
+  {
+    "number": 115,
+    "question": "Phân tử ${NH}_{3}$ có dạng hình học chóp tam giác.",
+    "options": {
+      "Đúng": "Đúng",
+      "Sai": "Sai"
+    },
+    "correct": "Đúng",
+    "type": "truefalse"
+  },
+  {
+    "number": 116,
+    "question": "Ammonia tan tốt trong nước nhờ giữa các phân tử ammonia có khả năng tạo liên kết hydrogen với nhau.",
+    "options": {
+      "Đúng": "Đúng",
+      "Sai": "Sai"
+    },
+    "correct": "Sai",
+    "type": "truefalse"
+  },
+  {
+    "number": 117,
+    "question": "Trong dung dịch, ammonia thể hiện tính base yếu do một phần nhỏ các phân tử ${NH}_{3}$ kết hợp với ion $H^{+}\\ \\ của\\ \\ \\ nước$ tạo ${NH}_{4}^{+}và\\ {OH}^{-}.$",
+    "options": {
+      "Đúng": "Đúng",
+      "Sai": "Sai"
+    },
+    "correct": "Đúng",
+    "type": "truefalse"
+  },
+  {
+    "number": 118,
+    "question": "Quá trình tổng hợp ammonia từ nitrogen và hydrogen là quá trình thuận nghịch nên có thể đạt hiệu suất 100%.",
+    "options": {
+      "Đúng": "Đúng",
+      "Sai": "Sai"
+    },
+    "correct": "Sai",
+    "type": "truefalse"
+  },
+  {
+    "number": 119,
+    "question": "Hầu hết các muối ammonium đều tan trong nước và phân li ra ion.",
+    "options": {
+      "Đúng": "Đúng",
+      "Sai": "Sai"
+    },
+    "correct": "Đúng",
+    "type": "truefalse"
+  },
+  {
+    "number": 120,
+    "question": "Khi đun nóng muối ammonium với dung dịch kiềm thấy xuất hiện khí mùi khai.",
+    "options": {
+      "Đúng": "Đúng",
+      "Sai": "Sai"
+    },
+    "correct": "Đúng",
+    "type": "truefalse"
+  },
+  {
+    "number": 121,
+    "question": "Nhiệt phân các muối ammonium đều thu được khí mùi khai.",
+    "options": {
+      "Đúng": "Đúng",
+      "Sai": "Sai"
+    },
+    "correct": "Sai",
+    "type": "truefalse"
+  },
+  {
+    "number": 122,
+    "question": "Khi phân tử ammonium phân li ra ion ammonium và anion gốc acid",
+    "options": {
+      "Đúng": "Đúng",
+      "Sai": "Sai"
+    },
+    "correct": "Đúng",
+    "type": "truefalse"
+  },
+  {
+    "number": 123,
+    "question": "Muối ammonium tồn tại dưới dạng inh thể ion, phân tử gồm cation ammonium và anion hydroxide.",
+    "options": {
+      "Đúng": "Đúng",
+      "Sai": "Sai"
+    },
+    "correct": "Sai",
+    "type": "truefalse"
+  },
+  {
+    "number": 124,
+    "question": "Tất cả muối \\$\\\\text{ammonium}\\$ đều dễ tan trong nước, khi tan điện li hoàn toàn thành cation ammonium và anion gốc acid.",
+    "options": {
+      "Đúng": "Đúng",
+      "Sai": "Sai"
+    },
+    "correct": "Đúng",
+    "type": "truefalse"
+  },
+  {
+    "number": 125,
+    "question": "Dung dịch muối ammonium phản ứng với dung dịch base đặc, nóng thoát ra chất khí làm quỳ tím ẩm hoá đỏ.",
+    "options": {
+      "Đúng": "Đúng",
+      "Sai": "Sai"
+    },
+    "correct": "Sai",
+    "type": "truefalse"
+  },
+  {
+    "number": 126,
+    "question": "Khí ${NH}_{3}$ tác dụng với nước theo phản ứng: ${NH}_{3} + H_{2}O \\rightleftharpoons {NH}_{4}^{+} + {OH}^{-}$.",
+    "options": {
+      "Đúng": "Đúng",
+      "Sai": "Sai"
+    },
+    "correct": "Đúng",
+    "type": "truefalse"
+  },
+  {
+    "number": 127,
+    "question": "Trong phản ứng của ${NH}_{3}$ tác dụng với dung dịch $HCl$ thì ${NH}_{3}$ đóng vai trò chất oxi hóa.",
+    "options": {
+      "Đúng": "Đúng",
+      "Sai": "Sai"
+    },
+    "correct": "Sai",
+    "type": "truefalse"
+  },
+  {
+    "number": 128,
+    "question": "Trong phản ứng của ${NH}_{3}$ tác dụng với $O_{2}$ thì ${NH}_{3}$đóng vai trò chất khử.",
+    "options": {
+      "Đúng": "Đúng",
+      "Sai": "Sai"
+    },
+    "correct": "Đúng",
+    "type": "truefalse"
+  },
+  {
+    "number": 129,
+    "question": "Cần bảo quản $H_{2}{SO}_{4}$ trong chai lọ đậy chặt, đặt ở vị trí chắc chắn.",
+    "options": {
+      "Đúng": "Đúng",
+      "Sai": "Sai"
+    },
+    "correct": "Đúng",
+    "type": "truefalse"
+  },
+  {
+    "number": 130,
+    "question": "Khi làm thí nghiệm với $H_{2}{SO}_{4}$ đặc cần dùng găng tay, không cần đeo kính bảo hộ và áo thí nghiệm.",
+    "options": {
+      "Đúng": "Đúng",
+      "Sai": "Sai"
+    },
+    "correct": "Sai",
+    "type": "truefalse"
+  },
+  {
+    "number": 131,
+    "question": "Khi pha loãng $H_{2}{SO}_{4}$ đặc cần cho từ từ nước vào acid, tránh làm ngược lại gây nguy hiểm.",
+    "options": {
+      "Đúng": "Đúng",
+      "Sai": "Sai"
+    },
+    "correct": "Sai",
+    "type": "truefalse"
+  },
+  {
+    "number": 132,
+    "question": "$H_{2}{SO}_{4}$ là chất lỏng, không màu, sánh như dầu, không bay hơi.",
+    "options": {
+      "Đúng": "Đúng",
+      "Sai": "Sai"
+    },
+    "correct": "Đúng",
+    "type": "truefalse"
+  },
+  {
+    "number": 133,
+    "question": "Tất cả các kim loại đều có thể tan được trong dung dịch $H_{2}{SO}_{4}$ đặc nóng.",
+    "options": {
+      "Đúng": "Đúng",
+      "Sai": "Sai"
+    },
+    "correct": "Sai",
+    "type": "truefalse"
+  },
+  {
+    "number": 134,
+    "question": "$Al,Fe,Cr$ không tan trong dung dịch $H_{2}{SO}_{4}$ đặc, nguội do bị thụ động hoá.",
+    "options": {
+      "Đúng": "Đúng",
+      "Sai": "Sai"
+    },
+    "correct": "Đúng",
+    "type": "truefalse"
+  },
+  {
+    "number": 135,
+    "question": "Muối sulfate được dùng để sản xuất phân đạm $({NH}_{4})_{2}{SO}_{4}$, sản xuất chất cản quang $({BaSO}_{4})$.",
+    "options": {
+      "Đúng": "Đúng",
+      "Sai": "Sai"
+    },
+    "correct": "Đúng",
+    "type": "truefalse"
+  },
+  {
+    "number": 136,
+    "question": "Phân bón như ammonium sulfate được điều chế từ sulfuric acid.",
+    "options": {
+      "Đúng": "Đúng",
+      "Sai": "Sai"
+    },
+    "correct": "Đúng",
+    "type": "truefalse"
+  },
+  {
+    "number": 137,
+    "question": "Để nhận biết ion ${SO}_{4}^{2 -}$ trong muối sulfate hoặc sulfuric acid ta dùng ion ${Ba}^{2 +}$ trong $Ba(OH)_{2}$, ${BaCl}_{2},{Ba(NO}_{3})_{2}.$",
+    "options": {
+      "Đúng": "Đúng",
+      "Sai": "Sai"
+    },
+    "correct": "Đúng",
+    "type": "truefalse"
+  },
+  {
+    "number": 138,
+    "question": "Cho dung dịch $H_{2}{SO}_{4}$ loãng tiếp xúc với lá kẽm zinc bị phủ bởi lớp zinc oxide thấy lớp oxide tan dần sau đó kim loại tan và có bọt khí xuất hiện.",
+    "options": {
+      "Đúng": "Đúng",
+      "Sai": "Sai"
+    },
+    "correct": "Đúng",
+    "type": "truefalse"
+  },
+  {
+    "number": 139,
+    "question": "Cho dung dịch $H_{2}{SO}_{4}$ loãng tiếp xúc với màu đã vôi hay màu phấn viết bảng thấy khí không thoát ra, dung dịch thu được có màu xanh lam.",
+    "options": {
+      "Đúng": "Đúng",
+      "Sai": "Sai"
+    },
+    "correct": "Sai",
+    "type": "truefalse"
+  },
+  {
+    "number": 140,
+    "question": "Cho dung dịch $H_{2}{SO}_{4}$ loãng tiếp xúc bột baking soda sodium hydrogencarbonate thấy bột baking soda tan ra, dung dịch sủi bọt khí, dung dịch thu được không màu.",
+    "options": {
+      "Đúng": "Đúng",
+      "Sai": "Sai"
+    },
+    "correct": "Đúng",
+    "type": "truefalse"
+  }
+]
